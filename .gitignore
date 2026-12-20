@@ -1,5 +1,14 @@
-node_modules
-dist
+# Dependencies & build artifacts
+node_modules/
+video/node_modules/
+video/out/
+video/build/
+.remotion/
+
+# Local agent skills & editor files
+.agents/
 .DS_Store
-.env
-out/preview-*
+Thumbs.db
+
+# Large rendered MP4 (distributed via GitHub Release)
+*.mp4

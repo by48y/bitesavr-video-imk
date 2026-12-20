@@ -1,0 +1,249 @@
+1
+00:00:00,900 --> 00:00:06,300
+Halo, kami Kelompok 5 dari kelas 2TIB,
+Teknik Informatika Politeknik Caltex Riau.
+
+2
+00:00:06,750 --> 00:00:11,400
+Ini BiteSavr, aplikasi penjualan makanan surplus
+berdiskon di Pekanbaru berbasis web.
+
+3
+00:00:11,450 --> 00:00:14,700
+Makanan enak, harga hemat, zero waste.
+
+4
+00:00:15,200 --> 00:00:20,100
+Kasusnya begini: di Pekanbaru ada banyak restoran,
+kafe, bakery, warung makan sampai hotel
+
+5
+00:00:20,150 --> 00:00:24,700
+yang setiap hari memproduksi makanan dalam jumlah besar
+untuk mengejar penjualan.
+
+6
+00:00:25,000 --> 00:00:28,650
+Masalahnya, jumlah produksi tidak selalu sama
+dengan jumlah pembeli.
+
+7
+00:00:28,750 --> 00:00:31,600
+Menjelang jam tutup, etalase sering kali masih penuh.
+
+8
+00:00:31,650 --> 00:00:35,400
+Roti yang baru dipanggang pagi tadi,
+nasi dan lauk yang masih hangat,
+
+9
+00:00:35,450 --> 00:00:39,500
+kue, kopi, dan makanan lain
+yang sebenarnya sangat layak konsumsi.
+
+10
+00:00:39,600 --> 00:00:45,000
+Makanan ini tidak bisa disimpan untuk besok
+karena kualitas dan kesegarannya akan turun,
+
+11
+00:00:45,300 --> 00:00:48,700
+dan outlet harus memproduksi yang baru
+demi menjaga standar.
+
+12
+00:00:48,850 --> 00:00:52,200
+Akibatnya, makanan yang masih enak itu
+terpaksa dibuang.
+
+13
+00:00:52,650 --> 00:00:57,200
+Setiap malam, kantong-kantong hitam berisi makanan
+layak konsumsi berakhir di tempat sampah.
+
+14
+00:00:57,600 --> 00:01:01,600
+Outlet kehilangan biaya bahan, tenaga,
+dan waktu yang sudah dikeluarkan,
+
+15
+00:01:01,700 --> 00:01:05,000
+sementara makanannya tidak memberi manfaat
+untuk siapa pun.
+
+16
+00:01:05,400 --> 00:01:12,100
+Padahal di kota yang sama, pada jam yang sama,
+banyak mahasiswa mencari makan malam terjangkau.
+
+17
+00:01:12,300 --> 00:01:16,250
+Dua kebutuhan ini sebenarnya saling melengkapi,
+
+18
+00:01:16,300 --> 00:01:19,800
+tetapi selama ini belum ada jembatan
+yang mempertemukan keduanya dengan cepat.
+
+19
+00:01:20,300 --> 00:01:21,800
+Masalahnya ada di dua sisi.
+
+20
+00:01:21,850 --> 00:01:28,800
+Di sisi pertama, pemilik outlet rugi biaya bahan
+dan sulit menyalurkan stok sebelum toko tutup.
+
+21
+00:01:29,250 --> 00:01:35,200
+Di sisi kedua, mahasiswa kos kesulitan mencari
+makan malam yang enak tapi tetap hemat di kantong.
+
+22
+00:01:35,500 --> 00:01:39,650
+Makanannya ada, yang membutuhkan juga ada,
+tapi keduanya tidak pernah bertemu.
+
+23
+00:01:40,100 --> 00:01:41,850
+Dari sinilah BiteSavr dirancang.
+
+24
+00:01:41,900 --> 00:01:48,700
+Makanan surplus dijual dengan diskon hingga 70%
+sebelum tutup, lalu diambil sendiri di outlet.
+
+25
+00:01:48,850 --> 00:01:53,200
+Stok dan batas jam ambilnya jelas,
+pemesanan dilakukan langsung dari ponsel,
+
+26
+00:01:53,250 --> 00:01:58,000
+dan pengambilan diverifikasi dengan kode QR
+jadi tidak perlu antre.
+
+27
+00:01:58,700 --> 00:02:03,000
+Sekarang kita demonstrasikan alurnya.
+Pertama, alur pelanggan dari ponsel.
+
+28
+00:02:03,300 --> 00:02:07,100
+Ini halaman utama BiteSavr
+dengan deal yang segera berakhir.
+
+29
+00:02:07,300 --> 00:02:08,400
+Kita buka katalog.
+
+30
+00:02:08,450 --> 00:02:15,100
+Di tiap kartu deal, badge diskon, sisa stok, dan batas jam
+langsung terlihat agar pengguna cepat memutuskan.
+
+31
+00:02:15,850 --> 00:02:17,250
+Kita pilih satu deal.
+
+32
+00:02:17,300 --> 00:02:24,000
+Di halaman detail, harga coret, harga diskon, sisa stok,
+lokasi outlet, dan jam ambil tampil transparan.
+
+33
+00:02:24,150 --> 00:02:25,500
+Tidak ada yang disembunyikan.
+
+34
+00:02:25,700 --> 00:02:30,000
+Lanjut ke checkout, satu layar ringkas
+dengan ringkasan pesanan yang jelas
+
+35
+00:02:30,050 --> 00:02:34,300
+dan tombol konfirmasi besar di jangkauan jempol
+agar pesanan selesai sebelum toko tutup.
+
+36
+00:02:34,600 --> 00:02:39,900
+Setelah terkonfirmasi, muncul QR Receipt lengkap
+dengan kode cadangan yang kontras tinggi.
+
+37
+00:02:40,050 --> 00:02:42,200
+QR inilah yang ditunjukkan ke kasir.
+
+38
+00:02:42,800 --> 00:02:44,850
+Kedua, alur mitra dari desktop.
+
+39
+00:02:45,050 --> 00:02:51,000
+Ini dashboard mitra untuk melihat produk aktif,
+transaksi hari ini, dan total pendapatan.
+
+40
+00:02:51,300 --> 00:02:55,250
+Di menu Produk Surplus, mitra mengelola
+makanan yang dijual malam ini.
+
+41
+00:02:55,300 --> 00:02:57,400
+Menambah produk baru juga mudah.
+
+42
+00:02:57,550 --> 00:03:03,500
+Cukup isi nama, kategori, harga normal, harga jual,
+stok, titik pengambilan, dan batas waktunya.
+
+43
+00:03:03,900 --> 00:03:07,800
+Transaksi yang masuk tercatat di menu Transaksi,
+dan saat pembeli datang,
+
+44
+00:03:07,850 --> 00:03:12,300
+kasir membuka menu Kasir, memindai QR pelanggan,
+lalu menekan konfirmasi.
+
+45
+00:03:12,500 --> 00:03:14,500
+Makanan hangat pun berpindah tangan.
+
+46
+00:03:14,750 --> 00:03:20,800
+Mitra juga punya Laporan Penjualan untuk melihat
+pendapatan, produk terlaris, dan status transaksi.
+
+47
+00:03:21,300 --> 00:03:23,350
+Ketiga, alur admin dari desktop.
+
+48
+00:03:23,600 --> 00:03:30,100
+Dashboard admin menampilkan tren transaksi, total mitra,
+total pengguna, produk tersedia, dan total pendapatan.
+
+49
+00:03:30,300 --> 00:03:36,900
+Admin mengelola mitra dan pengguna, termasuk
+memverifikasi mitra yang baru bergabung.
+
+50
+00:03:37,200 --> 00:03:44,200
+Semua produk dan transaksi dari seluruh outlet terpantau
+di satu tempat agar platform tetap terkendali.
+
+51
+00:03:44,900 --> 00:03:51,900
+Dengan BiteSavr, makanan yang tadinya terbuang berubah
+jadi penghasilan outlet dan makan malam hemat mahasiswa.
+
+52
+00:03:52,000 --> 00:03:53,950
+Satu pesanan, nol makanan terbuang.
+
+53
+00:03:54,050 --> 00:03:55,600
+Terima kasih.
