@@ -9,7 +9,11 @@
   },
   "private": true,
   "dependencies": {
+    "@remotion/captions": "^4.0.550",
     "@remotion/cli": "4.0.550",
+    "@remotion/google-fonts": "^4.0.550",
+    "@remotion/transitions": "^4.0.550",
+    "lucide-react": "^1.94.0",
     "react": "19.3.1",
     "react-dom": "19.3.1",
     "remotion": "4.0.550"
@@ -25,6 +29,8 @@
   "scripts": {
     "dev": "remotion studio",
     "build": "remotion bundle",
+    "render": "remotion render BiteSavrIMK out/bitesavr-imk.mp4",
+    "srt": "node scripts/generate-srt.mjs",
     "upgrade": "remotion upgrade",
     "lint": "eslint src && tsc"
   },

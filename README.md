@@ -1,54 +1,23 @@
-# Remotion video
+# BiteSavr — Video Presentasi IMK (Kelompok 5 · 2TIB)
 
-<p align="center">
-  <a href="https://github.com/remotion-dev/logo">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github.com/remotion-dev/logo/raw/main/animated-logo-banner-dark.apng">
-      <img alt="Animated Remotion Logo" src="https://github.com/remotion-dev/logo/raw/main/animated-logo-banner-light.gif">
-    </picture>
-  </a>
-</p>
+Proyek video vertikal 9:16 (`1080x1920`, `30 fps`, ~2 menit 6,5 detik) berbasis **Remotion** untuk presentasi mata kuliah Interaksi Manusia dan Komputer (pendekatan Design Thinking), Politeknik Caltex Riau.
 
-Welcome to your Remotion project!
+## Hasil Render
+- `out/bitesavr-imk.mp4` — Video vertikal 1080×1920 (H.264, 30 fps, tanpa narasi suara)
+- `out/bitesavr-imk.srt` — Subtitle bahasa Indonesia (10 cue, sinkron dengan timeline video)
 
-## Commands
-
-**Install Dependencies**
-
-```console
-npm i --loglevel=error
+## Menjalankan & Render Ulang
+```bash
+npm install
+npm run dev     # Buka Remotion Studio
+npm run render  # Render out/bitesavr-imk.mp4
+npm run srt     # Generate ulang out/bitesavr-imk.srt
 ```
 
-**Start Preview**
-
-```console
-npm run dev
+Render tanpa subtitle terbakar:
+```bash
+npx remotion render BiteSavrIMK out/bitesavr-imk-nosub.mp4 --props='{"showSubtitles":false,"karaokeMode":false}'
 ```
 
-**Render video**
-
-```console
-npx remotion render
-```
-
-**Upgrade Remotion**
-
-```console
-npx remotion upgrade
-```
-
-## Docs
-
-Get started with Remotion by reading the [fundamentals page](https://www.remotion.dev/docs/the-fundamentals).
-
-## Help
-
-We provide help on our [Discord server](https://discord.gg/6VzzNDwUwV).
-
-## Issues
-
-Found an issue with Remotion? [File an issue here](https://github.com/remotion-dev/remotion/issues/new).
-
-## License
-
-Note that for some entities a company license is needed. [Read the terms here](https://github.com/remotion-dev/remotion/blob/main/LICENSE.md).
+## Tentang BiteSavr
+Aplikasi web penjualan makanan surplus berdiskon di Pekanbaru — [bitesavr.xo.je](https://bitesavr.xo.je)

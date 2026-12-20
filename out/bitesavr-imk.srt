@@ -1,0 +1,39 @@
+1
+00:00:00,400 --> 00:00:10,600
+Halo, kami Kelompok 5. Ini BiteSavr, aplikasi penjualan makanan surplus berdiskon di Pekanbaru.
+
+2
+00:00:11,133 --> 00:00:24,100
+Kasusnya, tiap malam saat jam tutup, etalase outlet di Pekanbaru masih penuh makanan layak konsumsi.
+
+3
+00:00:24,633 --> 00:00:35,600
+Karena besok harus produksi baru, sisa makanan itu akhirnya masuk kantong hitam dan terbuang percuma.
+
+4
+00:00:36,133 --> 00:00:47,100
+Masalahnya, pemilik outlet rugi biaya bahan dan tidak punya cara cepat menyalurkan stok di jam kritis.
+
+5
+00:00:47,633 --> 00:00:58,600
+Di sisi lain, mahasiswa kos di kota yang sama kesulitan mencari makan malam yang enak dan hemat.
+
+6
+00:00:59,133 --> 00:01:11,100
+Solusinya BiteSavr: makanan surplus dijual dengan diskon hingga 70 persen sebelum toko tutup.
+
+7
+00:01:11,633 --> 00:01:24,600
+Stok dan batas jam ambil jelas, pesan langsung dari ponsel, dan verifikasi kode membuat pengambilan anti-antre.
+
+8
+00:01:25,133 --> 00:01:40,100
+Alur utamanya: buka katalog, lihat detail deal, lalu checkout dalam satu layar ringkas.
+
+9
+00:01:40,633 --> 00:01:55,600
+Setelah itu muncul QR receipt, ditunjukkan ke kasir untuk diverifikasi, dan makanan berpindah tangan.
+
+10
+00:01:56,133 --> 00:02:06,367
+Satu pesanan, nol makanan terbuang. Terima kasih.
